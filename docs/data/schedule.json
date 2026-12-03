@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN unofficial fixture schedule and confirmed-final flags (no scores or player results)",
-  "refreshed_at": "2026-12-03T03:21:17.377023Z",
+  "refreshed_at": "2026-12-03T18:19:09.646297Z",
   "days_verified": 22,
   "failed_dates": [],
   "games": [
@@ -850,6 +850,17 @@
       "home": "JAC",
       "kickoff_at": "2026-12-15T01:15:00Z",
       "espn_event_id": "401873123",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_15_SF_LAC",
+      "matchup": "SF @ LAC",
+      "season": 2026,
+      "week": 15,
+      "away": "SF",
+      "home": "LAC",
+      "kickoff_at": "2026-12-18T01:15:00Z",
+      "espn_event_id": "401873124",
       "game_state": "scheduled"
     }
   ]
