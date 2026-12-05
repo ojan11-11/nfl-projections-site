@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN unofficial fixture schedule and confirmed-final flags (no scores or player results)",
-  "refreshed_at": "2026-12-05T04:46:29.361118Z",
+  "refreshed_at": "2026-12-05T10:55:54.901942Z",
   "days_verified": 22,
   "failed_dates": [],
   "games": [
@@ -861,6 +861,28 @@
       "home": "LAC",
       "kickoff_at": "2026-12-18T01:15:00Z",
       "espn_event_id": "401873124",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_15_SEA_PHI",
+      "matchup": "SEA @ PHI",
+      "season": 2026,
+      "week": 15,
+      "away": "SEA",
+      "home": "PHI",
+      "kickoff_at": "2026-12-19T22:00:00Z",
+      "espn_event_id": "401873125",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_15_CHI_BUF",
+      "matchup": "CHI @ BUF",
+      "season": 2026,
+      "week": 15,
+      "away": "CHI",
+      "home": "BUF",
+      "kickoff_at": "2026-12-20T01:20:00Z",
+      "espn_event_id": "401873126",
       "game_state": "scheduled"
     }
   ]
