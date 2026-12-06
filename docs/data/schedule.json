@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN unofficial fixture schedule and confirmed-final flags (no scores or player results)",
-  "refreshed_at": "2026-12-06T03:37:04.475386Z",
+  "refreshed_at": "2026-12-06T10:36:21.335942Z",
   "days_verified": 22,
   "failed_dates": [],
   "games": [
@@ -883,6 +883,138 @@
       "home": "BUF",
       "kickoff_at": "2026-12-20T01:20:00Z",
       "espn_event_id": "401873126",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_15_ATL_WAS",
+      "matchup": "ATL @ WAS",
+      "season": 2026,
+      "week": 15,
+      "away": "ATL",
+      "home": "WAS",
+      "kickoff_at": "2026-12-20T18:00:00Z",
+      "espn_event_id": "401873127",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_15_BAL_PIT",
+      "matchup": "BAL @ PIT",
+      "season": 2026,
+      "week": 15,
+      "away": "BAL",
+      "home": "PIT",
+      "kickoff_at": "2026-12-20T18:00:00Z",
+      "espn_event_id": "401873128",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_15_CIN_CAR",
+      "matchup": "CIN @ CAR",
+      "season": 2026,
+      "week": 15,
+      "away": "CIN",
+      "home": "CAR",
+      "kickoff_at": "2026-12-20T18:00:00Z",
+      "espn_event_id": "401873129",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_15_CLE_NYG",
+      "matchup": "CLE @ NYG",
+      "season": 2026,
+      "week": 15,
+      "away": "CLE",
+      "home": "NYG",
+      "kickoff_at": "2026-12-20T18:00:00Z",
+      "espn_event_id": "401873130",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_15_IND_TEN",
+      "matchup": "IND @ TEN",
+      "season": 2026,
+      "week": 15,
+      "away": "IND",
+      "home": "TEN",
+      "kickoff_at": "2026-12-20T18:00:00Z",
+      "espn_event_id": "401873131",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_15_JAC_HOU",
+      "matchup": "JAC @ HOU",
+      "season": 2026,
+      "week": 15,
+      "away": "JAC",
+      "home": "HOU",
+      "kickoff_at": "2026-12-20T18:00:00Z",
+      "espn_event_id": "401873132",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_15_MIA_GB",
+      "matchup": "MIA @ GB",
+      "season": 2026,
+      "week": 15,
+      "away": "MIA",
+      "home": "GB",
+      "kickoff_at": "2026-12-20T18:00:00Z",
+      "espn_event_id": "401873133",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_15_NO_TB",
+      "matchup": "NO @ TB",
+      "season": 2026,
+      "week": 15,
+      "away": "NO",
+      "home": "TB",
+      "kickoff_at": "2026-12-20T18:00:00Z",
+      "espn_event_id": "401873134",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_15_NYJ_ARI",
+      "matchup": "NYJ @ ARI",
+      "season": 2026,
+      "week": 15,
+      "away": "NYJ",
+      "home": "ARI",
+      "kickoff_at": "2026-12-20T21:05:00Z",
+      "espn_event_id": "401873135",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_15_DAL_LAR",
+      "matchup": "DAL @ LAR",
+      "season": 2026,
+      "week": 15,
+      "away": "DAL",
+      "home": "LAR",
+      "kickoff_at": "2026-12-20T21:25:00Z",
+      "espn_event_id": "401873136",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_15_DEN_LV",
+      "matchup": "DEN @ LV",
+      "season": 2026,
+      "week": 15,
+      "away": "DEN",
+      "home": "LV",
+      "kickoff_at": "2026-12-20T21:25:00Z",
+      "espn_event_id": "401873137",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_15_DET_MIN",
+      "matchup": "DET @ MIN",
+      "season": 2026,
+      "week": 15,
+      "away": "DET",
+      "home": "MIN",
+      "kickoff_at": "2026-12-21T01:20:00Z",
+      "espn_event_id": "401873138",
       "game_state": "scheduled"
     }
   ]
