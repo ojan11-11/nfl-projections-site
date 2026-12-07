@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN unofficial fixture schedule and confirmed-final flags (no scores or player results)",
-  "refreshed_at": "2026-12-06T22:58:32.742019Z",
+  "refreshed_at": "2026-12-07T01:56:35.274496Z",
   "days_verified": 22,
   "failed_dates": [],
   "games": [
@@ -630,7 +630,7 @@
       "home": "DEN",
       "kickoff_at": "2026-12-06T21:05:00Z",
       "espn_event_id": "401873103",
-      "game_state": "started"
+      "game_state": "final"
     },
     {
       "game_id": "2026_13_PHI_ARI",
@@ -641,7 +641,7 @@
       "home": "ARI",
       "kickoff_at": "2026-12-06T21:05:00Z",
       "espn_event_id": "401873104",
-      "game_state": "started"
+      "game_state": "final"
     },
     {
       "game_id": "2026_13_BUF_NE",
@@ -652,7 +652,7 @@
       "home": "NE",
       "kickoff_at": "2026-12-06T21:25:00Z",
       "espn_event_id": "401873105",
-      "game_state": "started"
+      "game_state": "final"
     },
     {
       "game_id": "2026_13_CAR_MIN",
@@ -663,7 +663,7 @@
       "home": "MIN",
       "kickoff_at": "2026-12-06T21:25:00Z",
       "espn_event_id": "401873106",
-      "game_state": "started"
+      "game_state": "final"
     },
     {
       "game_id": "2026_13_HOU_PIT",
@@ -674,7 +674,7 @@
       "home": "PIT",
       "kickoff_at": "2026-12-07T01:20:00Z",
       "espn_event_id": "401873107",
-      "game_state": "scheduled"
+      "game_state": "started"
     },
     {
       "game_id": "2026_13_DAL_SEA",
