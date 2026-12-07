@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN unofficial fixture schedule and confirmed-final flags (no scores or player results)",
-  "refreshed_at": "2026-12-07T04:42:27.186901Z",
+  "refreshed_at": "2026-12-07T11:47:46.287406Z",
   "days_verified": 22,
   "failed_dates": [],
   "games": [
@@ -1015,6 +1015,17 @@
       "home": "MIN",
       "kickoff_at": "2026-12-21T01:20:00Z",
       "espn_event_id": "401873138",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_15_NE_KC",
+      "matchup": "NE @ KC",
+      "season": 2026,
+      "week": 15,
+      "away": "NE",
+      "home": "KC",
+      "kickoff_at": "2026-12-22T01:15:00Z",
+      "espn_event_id": "401873139",
       "game_state": "scheduled"
     }
   ]
