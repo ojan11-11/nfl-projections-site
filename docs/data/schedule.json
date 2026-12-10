@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN unofficial fixture schedule and confirmed-final flags (no scores or player results)",
-  "refreshed_at": "2026-12-10T04:19:26.975562Z",
+  "refreshed_at": "2026-12-10T14:53:21.488943Z",
   "days_verified": 22,
   "failed_dates": [],
   "games": [
@@ -1026,6 +1026,17 @@
       "home": "KC",
       "kickoff_at": "2026-12-22T01:15:00Z",
       "espn_event_id": "401873139",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_16_HOU_PHI",
+      "matchup": "HOU @ PHI",
+      "season": 2026,
+      "week": 16,
+      "away": "HOU",
+      "home": "PHI",
+      "kickoff_at": "2026-12-25T01:15:00Z",
+      "espn_event_id": "401873140",
       "game_state": "scheduled"
     }
   ]
