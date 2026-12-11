@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN unofficial fixture schedule and confirmed-final flags (no scores or player results)",
-  "refreshed_at": "2026-12-10T19:56:05.225699Z",
+  "refreshed_at": "2026-12-11T08:15:29.894611Z",
   "days_verified": 22,
   "failed_dates": [],
   "games": [
@@ -696,7 +696,7 @@
       "home": "NE",
       "kickoff_at": "2026-12-11T01:15:00Z",
       "espn_event_id": "401873109",
-      "game_state": "scheduled"
+      "game_state": "final"
     },
     {
       "game_id": "2026_14_ATL_CLE",
@@ -1037,6 +1037,39 @@
       "home": "PHI",
       "kickoff_at": "2026-12-25T01:15:00Z",
       "espn_event_id": "401873140",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_16_GB_CHI",
+      "matchup": "GB @ CHI",
+      "season": 2026,
+      "week": 16,
+      "away": "GB",
+      "home": "CHI",
+      "kickoff_at": "2026-12-25T18:00:00Z",
+      "espn_event_id": "401873141",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_16_BUF_DEN",
+      "matchup": "BUF @ DEN",
+      "season": 2026,
+      "week": 16,
+      "away": "BUF",
+      "home": "DEN",
+      "kickoff_at": "2026-12-25T21:30:00Z",
+      "espn_event_id": "401873142",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_16_LAR_SEA",
+      "matchup": "LAR @ SEA",
+      "season": 2026,
+      "week": 16,
+      "away": "LAR",
+      "home": "SEA",
+      "kickoff_at": "2026-12-26T01:15:00Z",
+      "espn_event_id": "401873143",
       "game_state": "scheduled"
     }
   ]
