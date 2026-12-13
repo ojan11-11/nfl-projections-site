@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN unofficial fixture schedule and confirmed-final flags (no scores or player results)",
-  "refreshed_at": "2026-12-13T08:45:16.352474Z",
+  "refreshed_at": "2026-12-13T22:21:23.513672Z",
   "days_verified": 22,
   "failed_dates": [],
   "games": [
@@ -707,7 +707,7 @@
       "home": "CLE",
       "kickoff_at": "2026-12-13T18:00:00Z",
       "espn_event_id": "401873110",
-      "game_state": "scheduled"
+      "game_state": "final"
     },
     {
       "game_id": "2026_14_CHI_MIA",
@@ -718,7 +718,7 @@
       "home": "MIA",
       "kickoff_at": "2026-12-13T18:00:00Z",
       "espn_event_id": "401873111",
-      "game_state": "scheduled"
+      "game_state": "final"
     },
     {
       "game_id": "2026_14_DEN_NYJ",
@@ -729,7 +729,7 @@
       "home": "NYJ",
       "kickoff_at": "2026-12-13T18:00:00Z",
       "espn_event_id": "401873112",
-      "game_state": "scheduled"
+      "game_state": "final"
     },
     {
       "game_id": "2026_14_HOU_WAS",
@@ -740,7 +740,7 @@
       "home": "WAS",
       "kickoff_at": "2026-12-13T18:00:00Z",
       "espn_event_id": "401873113",
-      "game_state": "scheduled"
+      "game_state": "final"
     },
     {
       "game_id": "2026_14_IND_PHI",
@@ -751,7 +751,7 @@
       "home": "PHI",
       "kickoff_at": "2026-12-13T18:00:00Z",
       "espn_event_id": "401873114",
-      "game_state": "scheduled"
+      "game_state": "final"
     },
     {
       "game_id": "2026_14_KC_CIN",
@@ -762,7 +762,7 @@
       "home": "CIN",
       "kickoff_at": "2026-12-13T18:00:00Z",
       "espn_event_id": "401873119",
-      "game_state": "scheduled"
+      "game_state": "final"
     },
     {
       "game_id": "2026_14_NO_CAR",
@@ -773,7 +773,7 @@
       "home": "CAR",
       "kickoff_at": "2026-12-13T18:00:00Z",
       "espn_event_id": "401873115",
-      "game_state": "scheduled"
+      "game_state": "final"
     },
     {
       "game_id": "2026_14_TB_BAL",
@@ -784,7 +784,7 @@
       "home": "BAL",
       "kickoff_at": "2026-12-13T18:00:00Z",
       "espn_event_id": "401873116",
-      "game_state": "scheduled"
+      "game_state": "final"
     },
     {
       "game_id": "2026_14_TEN_DET",
@@ -795,7 +795,7 @@
       "home": "DET",
       "kickoff_at": "2026-12-13T18:00:00Z",
       "espn_event_id": "401873117",
-      "game_state": "scheduled"
+      "game_state": "final"
     },
     {
       "game_id": "2026_14_LAC_LV",
@@ -806,7 +806,7 @@
       "home": "LV",
       "kickoff_at": "2026-12-13T21:05:00Z",
       "espn_event_id": "401873118",
-      "game_state": "scheduled"
+      "game_state": "started"
     },
     {
       "game_id": "2026_14_LAR_SF",
@@ -817,7 +817,7 @@
       "home": "SF",
       "kickoff_at": "2026-12-13T21:25:00Z",
       "espn_event_id": "401873120",
-      "game_state": "scheduled"
+      "game_state": "started"
     },
     {
       "game_id": "2026_14_NYG_SEA",
@@ -828,7 +828,7 @@
       "home": "SEA",
       "kickoff_at": "2026-12-13T21:25:00Z",
       "espn_event_id": "401873121",
-      "game_state": "scheduled"
+      "game_state": "started"
     },
     {
       "game_id": "2026_14_BUF_GB",
