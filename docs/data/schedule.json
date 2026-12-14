@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN unofficial fixture schedule and confirmed-final flags (no scores or player results)",
-  "refreshed_at": "2026-12-14T01:08:57.440352Z",
+  "refreshed_at": "2026-12-14T10:17:08.007668Z",
   "days_verified": 22,
   "failed_dates": [],
   "games": [
@@ -839,7 +839,7 @@
       "home": "GB",
       "kickoff_at": "2026-12-14T01:20:00Z",
       "espn_event_id": "401873122",
-      "game_state": "scheduled"
+      "game_state": "final"
     },
     {
       "game_id": "2026_14_PIT_JAC",
@@ -1191,6 +1191,17 @@
       "home": "DAL",
       "kickoff_at": "2026-12-28T01:20:00Z",
       "espn_event_id": "401873154",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_16_NYG_DET",
+      "matchup": "NYG @ DET",
+      "season": 2026,
+      "week": 16,
+      "away": "NYG",
+      "home": "DET",
+      "kickoff_at": "2026-12-29T01:15:00Z",
+      "espn_event_id": "401873155",
       "game_state": "scheduled"
     }
   ]
