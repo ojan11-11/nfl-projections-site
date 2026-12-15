@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN unofficial fixture schedule and confirmed-final flags (no scores or player results)",
-  "refreshed_at": "2026-12-14T15:52:09.836581Z",
+  "refreshed_at": "2026-12-15T12:51:08.068019Z",
   "days_verified": 22,
   "failed_dates": [],
   "games": [
@@ -850,7 +850,7 @@
       "home": "JAC",
       "kickoff_at": "2026-12-15T01:15:00Z",
       "espn_event_id": "401873123",
-      "game_state": "scheduled"
+      "game_state": "final"
     },
     {
       "game_id": "2026_15_SF_LAC",
@@ -1073,36 +1073,14 @@
       "game_state": "scheduled"
     },
     {
-      "game_id": "2026_16_CAR_PIT",
-      "matchup": "CAR @ PIT",
-      "season": 2026,
-      "week": 16,
-      "away": "CAR",
-      "home": "PIT",
-      "kickoff_at": "2026-12-27T05:00:00Z",
-      "espn_event_id": "401873144",
-      "game_state": "scheduled"
-    },
-    {
       "game_id": "2026_16_CIN_IND",
       "matchup": "CIN @ IND",
       "season": 2026,
       "week": 16,
       "away": "CIN",
       "home": "IND",
-      "kickoff_at": "2026-12-27T05:00:00Z",
+      "kickoff_at": "2026-12-26T21:30:00Z",
       "espn_event_id": "401873145",
-      "game_state": "scheduled"
-    },
-    {
-      "game_id": "2026_16_TB_ATL",
-      "matchup": "TB @ ATL",
-      "season": 2026,
-      "week": 16,
-      "away": "TB",
-      "home": "ATL",
-      "kickoff_at": "2026-12-27T05:00:00Z",
-      "espn_event_id": "401873146",
       "game_state": "scheduled"
     },
     {
@@ -1112,7 +1090,7 @@
       "week": 16,
       "away": "WAS",
       "home": "MIN",
-      "kickoff_at": "2026-12-27T05:00:00Z",
+      "kickoff_at": "2026-12-27T01:00:00Z",
       "espn_event_id": "401873147",
       "game_state": "scheduled"
     },
@@ -1125,6 +1103,17 @@
       "home": "NO",
       "kickoff_at": "2026-12-27T18:00:00Z",
       "espn_event_id": "401873148",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_16_CAR_PIT",
+      "matchup": "CAR @ PIT",
+      "season": 2026,
+      "week": 16,
+      "away": "CAR",
+      "home": "PIT",
+      "kickoff_at": "2026-12-27T18:00:00Z",
+      "espn_event_id": "401873144",
       "game_state": "scheduled"
     },
     {
@@ -1158,6 +1147,17 @@
       "home": "NYJ",
       "kickoff_at": "2026-12-27T18:00:00Z",
       "espn_event_id": "401873151",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_16_TB_ATL",
+      "matchup": "TB @ ATL",
+      "season": 2026,
+      "week": 16,
+      "away": "TB",
+      "home": "ATL",
+      "kickoff_at": "2026-12-27T18:00:00Z",
+      "espn_event_id": "401873146",
       "game_state": "scheduled"
     },
     {
