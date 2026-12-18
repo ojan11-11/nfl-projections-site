@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN unofficial fixture schedule and confirmed-final flags (no scores or player results)",
-  "refreshed_at": "2026-12-18T02:31:02.015368Z",
+  "refreshed_at": "2026-12-18T05:58:31.515273Z",
   "days_verified": 22,
   "failed_dates": [],
   "games": [
@@ -861,7 +861,7 @@
       "home": "LAC",
       "kickoff_at": "2026-12-18T01:15:00Z",
       "espn_event_id": "401873124",
-      "game_state": "started"
+      "game_state": "final"
     },
     {
       "game_id": "2026_15_SEA_PHI",
