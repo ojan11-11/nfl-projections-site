@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN unofficial fixture schedule and confirmed-final flags (no scores or player results)",
-  "refreshed_at": "2026-12-19T19:58:34.532472Z",
+  "refreshed_at": "2026-12-19T22:21:22.389421Z",
   "days_verified": 22,
   "failed_dates": [],
   "games": [
@@ -872,7 +872,7 @@
       "home": "PHI",
       "kickoff_at": "2026-12-19T22:00:00Z",
       "espn_event_id": "401873125",
-      "game_state": "scheduled"
+      "game_state": "started"
     },
     {
       "game_id": "2026_15_CHI_BUF",
