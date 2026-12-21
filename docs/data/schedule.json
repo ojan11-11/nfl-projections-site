@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN unofficial fixture schedule and confirmed-final flags (no scores or player results)",
-  "refreshed_at": "2026-12-21T02:22:12.742636Z",
+  "refreshed_at": "2026-12-21T06:29:46.828028Z",
   "days_verified": 22,
   "failed_dates": [],
   "games": [
@@ -1015,7 +1015,7 @@
       "home": "MIN",
       "kickoff_at": "2026-12-21T01:20:00Z",
       "espn_event_id": "401873138",
-      "game_state": "started"
+      "game_state": "final"
     },
     {
       "game_id": "2026_15_NE_KC",
@@ -1367,6 +1367,17 @@
       "home": "SF",
       "kickoff_at": "2027-01-04T01:20:00Z",
       "espn_event_id": "401873170",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_17_HOU_GB",
+      "matchup": "HOU @ GB",
+      "season": 2026,
+      "week": 17,
+      "away": "HOU",
+      "home": "GB",
+      "kickoff_at": "2027-01-05T01:15:00Z",
+      "espn_event_id": "401873171",
       "game_state": "scheduled"
     }
   ]
