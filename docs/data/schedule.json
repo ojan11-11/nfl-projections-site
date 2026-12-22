@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN unofficial fixture schedule and confirmed-final flags (no scores or player results)",
-  "refreshed_at": "2026-12-22T09:13:20.978809Z",
+  "refreshed_at": "2026-12-22T16:59:13.772979Z",
   "days_verified": 22,
   "failed_dates": [],
   "games": [
@@ -1216,14 +1216,14 @@
       "game_state": "scheduled"
     },
     {
-      "game_id": "2026_17_DEN_NE",
-      "matchup": "DEN @ NE",
+      "game_id": "2026_17_WAS_JAC",
+      "matchup": "WAS @ JAC",
       "season": 2026,
       "week": 17,
-      "away": "DEN",
-      "home": "NE",
-      "kickoff_at": "2027-01-03T05:00:00Z",
-      "espn_event_id": "401873157",
+      "away": "WAS",
+      "home": "JAC",
+      "kickoff_at": "2027-01-02T21:30:00Z",
+      "espn_event_id": "401873160",
       "game_state": "scheduled"
     },
     {
@@ -1233,30 +1233,8 @@
       "week": 17,
       "away": "KC",
       "home": "LAC",
-      "kickoff_at": "2027-01-03T05:00:00Z",
+      "kickoff_at": "2027-01-03T01:00:00Z",
       "espn_event_id": "401873158",
-      "game_state": "scheduled"
-    },
-    {
-      "game_id": "2026_17_LAR_TB",
-      "matchup": "LAR @ TB",
-      "season": 2026,
-      "week": 17,
-      "away": "LAR",
-      "home": "TB",
-      "kickoff_at": "2027-01-03T05:00:00Z",
-      "espn_event_id": "401873159",
-      "game_state": "scheduled"
-    },
-    {
-      "game_id": "2026_17_WAS_JAC",
-      "matchup": "WAS @ JAC",
-      "season": 2026,
-      "week": 17,
-      "away": "WAS",
-      "home": "JAC",
-      "kickoff_at": "2027-01-03T05:00:00Z",
-      "espn_event_id": "401873160",
       "game_state": "scheduled"
     },
     {
@@ -1279,6 +1257,17 @@
       "home": "CLE",
       "kickoff_at": "2027-01-03T18:00:00Z",
       "espn_event_id": "401873162",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_17_LAR_TB",
+      "matchup": "LAR @ TB",
+      "season": 2026,
+      "week": 17,
+      "away": "LAR",
+      "home": "TB",
+      "kickoff_at": "2027-01-03T18:00:00Z",
+      "espn_event_id": "401873159",
       "game_state": "scheduled"
     },
     {
@@ -1365,8 +1354,19 @@
       "week": 17,
       "away": "PHI",
       "home": "SF",
-      "kickoff_at": "2027-01-04T01:20:00Z",
+      "kickoff_at": "2027-01-03T21:25:00Z",
       "espn_event_id": "401873170",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_17_DEN_NE",
+      "matchup": "DEN @ NE",
+      "season": 2026,
+      "week": 17,
+      "away": "DEN",
+      "home": "NE",
+      "kickoff_at": "2027-01-04T01:20:00Z",
+      "espn_event_id": "401873157",
       "game_state": "scheduled"
     },
     {
