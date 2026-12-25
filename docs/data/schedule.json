@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN unofficial fixture schedule and confirmed-final flags (no scores or player results)",
-  "refreshed_at": "2026-12-25T14:55:46.974072Z",
+  "refreshed_at": "2026-12-25T20:41:36.559193Z",
   "days_verified": 22,
   "failed_dates": [],
   "games": [
@@ -1048,7 +1048,7 @@
       "home": "CHI",
       "kickoff_at": "2026-12-25T18:00:00Z",
       "espn_event_id": "401873141",
-      "game_state": "scheduled"
+      "game_state": "started"
     },
     {
       "game_id": "2026_16_BUF_DEN",
