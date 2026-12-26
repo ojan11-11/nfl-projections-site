@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN unofficial fixture schedule and confirmed-final flags (no scores or player results)",
-  "refreshed_at": "2026-12-26T20:31:17.563716Z",
+  "refreshed_at": "2026-12-26T23:47:59.512518Z",
   "days_verified": 22,
   "failed_dates": [],
   "games": [
@@ -1081,7 +1081,7 @@
       "home": "IND",
       "kickoff_at": "2026-12-26T21:30:00Z",
       "espn_event_id": "401873145",
-      "game_state": "scheduled"
+      "game_state": "started"
     },
     {
       "game_id": "2026_16_WAS_MIN",
