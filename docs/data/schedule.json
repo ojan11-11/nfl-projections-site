@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN unofficial fixture schedule and confirmed-final flags (no scores or player results)",
-  "refreshed_at": "2026-12-27T00:10:42.227754Z",
+  "refreshed_at": "2026-12-27T06:04:32.571535Z",
   "days_verified": 22,
   "failed_dates": [],
   "games": [
@@ -1081,7 +1081,7 @@
       "home": "IND",
       "kickoff_at": "2026-12-26T21:30:00Z",
       "espn_event_id": "401873145",
-      "game_state": "started"
+      "game_state": "final"
     },
     {
       "game_id": "2026_16_WAS_MIN",
@@ -1092,7 +1092,7 @@
       "home": "MIN",
       "kickoff_at": "2026-12-27T01:00:00Z",
       "espn_event_id": "401873147",
-      "game_state": "scheduled"
+      "game_state": "final"
     },
     {
       "game_id": "2026_16_ARI_NO",
@@ -1378,6 +1378,182 @@
       "home": "GB",
       "kickoff_at": "2027-01-05T01:15:00Z",
       "espn_event_id": "401873171",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_18_ATL_CAR",
+      "matchup": "ATL @ CAR",
+      "season": 2026,
+      "week": 18,
+      "away": "ATL",
+      "home": "CAR",
+      "kickoff_at": "2027-01-10T05:00:00Z",
+      "espn_event_id": "401873172",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_18_CHI_MIN",
+      "matchup": "CHI @ MIN",
+      "season": 2026,
+      "week": 18,
+      "away": "CHI",
+      "home": "MIN",
+      "kickoff_at": "2027-01-10T05:00:00Z",
+      "espn_event_id": "401873173",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_18_CLE_CIN",
+      "matchup": "CLE @ CIN",
+      "season": 2026,
+      "week": 18,
+      "away": "CLE",
+      "home": "CIN",
+      "kickoff_at": "2027-01-10T05:00:00Z",
+      "espn_event_id": "401873174",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_18_DAL_WAS",
+      "matchup": "DAL @ WAS",
+      "season": 2026,
+      "week": 18,
+      "away": "DAL",
+      "home": "WAS",
+      "kickoff_at": "2027-01-10T05:00:00Z",
+      "espn_event_id": "401873175",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_18_DET_GB",
+      "matchup": "DET @ GB",
+      "season": 2026,
+      "week": 18,
+      "away": "DET",
+      "home": "GB",
+      "kickoff_at": "2027-01-10T05:00:00Z",
+      "espn_event_id": "401873176",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_18_JAC_IND",
+      "matchup": "JAC @ IND",
+      "season": 2026,
+      "week": 18,
+      "away": "JAC",
+      "home": "IND",
+      "kickoff_at": "2027-01-10T05:00:00Z",
+      "espn_event_id": "401873177",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_18_LAC_DEN",
+      "matchup": "LAC @ DEN",
+      "season": 2026,
+      "week": 18,
+      "away": "LAC",
+      "home": "DEN",
+      "kickoff_at": "2027-01-10T05:00:00Z",
+      "espn_event_id": "401873179",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_18_LV_KC",
+      "matchup": "LV @ KC",
+      "season": 2026,
+      "week": 18,
+      "away": "LV",
+      "home": "KC",
+      "kickoff_at": "2027-01-10T05:00:00Z",
+      "espn_event_id": "401873178",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_18_MIA_NE",
+      "matchup": "MIA @ NE",
+      "season": 2026,
+      "week": 18,
+      "away": "MIA",
+      "home": "NE",
+      "kickoff_at": "2027-01-10T05:00:00Z",
+      "espn_event_id": "401873180",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_18_NYJ_BUF",
+      "matchup": "NYJ @ BUF",
+      "season": 2026,
+      "week": 18,
+      "away": "NYJ",
+      "home": "BUF",
+      "kickoff_at": "2027-01-10T05:00:00Z",
+      "espn_event_id": "401873181",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_18_PHI_NYG",
+      "matchup": "PHI @ NYG",
+      "season": 2026,
+      "week": 18,
+      "away": "PHI",
+      "home": "NYG",
+      "kickoff_at": "2027-01-10T05:00:00Z",
+      "espn_event_id": "401873182",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_18_PIT_BAL",
+      "matchup": "PIT @ BAL",
+      "season": 2026,
+      "week": 18,
+      "away": "PIT",
+      "home": "BAL",
+      "kickoff_at": "2027-01-10T05:00:00Z",
+      "espn_event_id": "401873183",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_18_SEA_LAR",
+      "matchup": "SEA @ LAR",
+      "season": 2026,
+      "week": 18,
+      "away": "SEA",
+      "home": "LAR",
+      "kickoff_at": "2027-01-10T05:00:00Z",
+      "espn_event_id": "401873185",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_18_SF_ARI",
+      "matchup": "SF @ ARI",
+      "season": 2026,
+      "week": 18,
+      "away": "SF",
+      "home": "ARI",
+      "kickoff_at": "2027-01-10T05:00:00Z",
+      "espn_event_id": "401873184",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_18_TB_NO",
+      "matchup": "TB @ NO",
+      "season": 2026,
+      "week": 18,
+      "away": "TB",
+      "home": "NO",
+      "kickoff_at": "2027-01-10T05:00:00Z",
+      "espn_event_id": "401873186",
+      "game_state": "scheduled"
+    },
+    {
+      "game_id": "2026_18_TEN_HOU",
+      "matchup": "TEN @ HOU",
+      "season": 2026,
+      "week": 18,
+      "away": "TEN",
+      "home": "HOU",
+      "kickoff_at": "2027-01-10T05:00:00Z",
+      "espn_event_id": "401873187",
       "game_state": "scheduled"
     }
   ]
