@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "ESPN unofficial fixture schedule and confirmed-final flags (no scores or player results)",
-  "refreshed_at": "2026-12-31T22:20:05.596117Z",
+  "refreshed_at": "2027-01-01T02:54:57.631852Z",
   "days_verified": 22,
   "failed_dates": [],
   "games": [
@@ -1213,7 +1213,7 @@
       "home": "CIN",
       "kickoff_at": "2027-01-01T01:15:00Z",
       "espn_event_id": "401873156",
-      "game_state": "scheduled"
+      "game_state": "started"
     },
     {
       "game_id": "2026_17_WAS_JAC",
